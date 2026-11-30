@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:17:00Z",
+  "generated_at": "2026-11-30T18:43:17Z",
   "user_agent": "ProjectusIndexer/1.0 (local discovery tool)",
   "sources": [
     {
@@ -54,7 +54,7 @@
       "http_status": null,
       "count": 10,
       "fetched_at": "2026-11-11T10:16:35Z",
-      "duration_ms": 69,
+      "duration_ms": 82,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://makezine.com/feed/"
@@ -96,7 +96,7 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:38Z",
-      "duration_ms": 178,
+      "duration_ms": 357,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://learn.adafruit.com/feed"
@@ -152,7 +152,7 @@
       "http_status": 403,
       "count": 0,
       "fetched_at": null,
-      "duration_ms": 173,
+      "duration_ms": 135,
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "stale": false,
       "url": "https://electrogeek.com/feed/"
@@ -180,7 +180,7 @@
       "http_status": null,
       "count": 9,
       "fetched_at": "2026-11-11T10:16:44Z",
-      "duration_ms": 1272,
+      "duration_ms": 1596,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.inventable.eu/feed/"
@@ -235,8 +235,8 @@
       "status": "ok",
       "http_status": 200,
       "count": 12,
-      "fetched_at": "2026-11-29T15:16:50Z",
-      "duration_ms": 438,
+      "fetched_at": "2026-11-30T18:43:06Z",
+      "duration_ms": 700,
       "error": null,
       "stale": false,
       "url": "https://forum.arduino.cc/latest.json"
@@ -249,8 +249,8 @@
       "status": "ok",
       "http_status": 200,
       "count": 12,
-      "fetched_at": "2026-11-29T15:16:52Z",
-      "duration_ms": 443,
+      "fetched_at": "2026-11-30T18:43:08Z",
+      "duration_ms": 589,
       "error": null,
       "stale": false,
       "url": "https://api.github.com/search/repositories?q=topic%3Aarduino&sort=stars&order=desc&per_page=12"
@@ -320,7 +320,7 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:53Z",
-      "duration_ms": 736,
+      "duration_ms": 968,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.raspberrypi.com/tutorials/feed/"
@@ -334,61 +334,13 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:58Z",
-      "duration_ms": 1335,
+      "duration_ms": 1586,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.hispasonic.com/rss"
     }
   ],
   "items": [
-    {
-      "id": "github:66b15448c87b",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "makerspet/oomwoo",
-      "url": "https://github.com/makerspet/oomwoo",
-      "summary": "Open-source vacuum robot cleaner",
-      "published_at": "2026-11-29T14:58:42Z",
-      "image": null,
-      "tags": [
-        "github",
-        "3d-printing",
-        "arduino",
-        "diy-electronics",
-        "diy-project",
-        "esp32",
-        "esp32-arduino",
-        "home-assistant"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
-    },
-    {
-      "id": "github:694a788ea181",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "arendst/Tasmota",
-      "url": "https://github.com/arendst/Tasmota",
-      "summary": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at",
-      "published_at": "2026-11-29T14:31:33Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "automation",
-        "esp32",
-        "esp8266",
-        "firmware",
-        "iot",
-        "knx"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
-    },
     {
       "id": "github:c910da55360c",
       "source_id": "github",
@@ -398,7 +350,7 @@
       "title": "espressif/arduino-esp32",
       "url": "https://github.com/espressif/arduino-esp32",
       "summary": "Arduino core for the ESP32 family of SoCs",
-      "published_at": "2026-11-29T14:11:09Z",
+      "published_at": "2026-11-30T18:02:11Z",
       "image": null,
       "tags": [
         "github",
@@ -408,55 +360,67 @@
         "C++"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
+      "fetched_at": "2026-11-30T18:43:08Z"
     },
     {
-      "id": "github:e11d07998511",
+      "id": "github:efd98bb82151",
       "source_id": "github",
       "source_name": "GitHub",
       "category": "hardware",
       "language": "multi",
-      "title": "tinygo-org/tinygo",
-      "url": "https://github.com/tinygo-org/tinygo",
-      "summary": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
-      "published_at": "2026-11-29T13:50:58Z",
+      "title": "MarlinFirmware/Marlin",
+      "url": "https://github.com/MarlinFirmware/Marlin",
+      "summary": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all common platforms. Many commercial 3D printers come with Marlin installed. Check with your vendor if you need source code for your specific machine.",
+      "published_at": "2026-11-30T17:59:20Z",
       "image": null,
       "tags": [
         "github",
-        "adafruit",
+        "3d-printing",
         "arduino",
-        "arm",
+        "atmel",
         "avr",
         "esp32",
-        "gpio",
-        "i2c"
+        "firmware",
+        "hacktoberfest"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
+      "fetched_at": "2026-11-30T18:43:08Z"
     },
     {
-      "id": "github:4afefab3e8c6",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
+      "id": "arduino-forum:691b1bebba4c",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
       "language": "multi",
-      "title": "lvgl/lvgl",
-      "url": "https://github.com/lvgl/lvgl",
-      "summary": "LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.",
-      "published_at": "2026-11-29T13:22:49Z",
+      "title": "Have you got an ESP32-P4 panel to display after update to esp32 4.0.0 ?",
+      "url": "https://forum.arduino.cc/t/have-you-got-an-esp32-p4-panel-to-display-after-update-to-esp32-4-0-0/1469767",
+      "summary": "",
+      "published_at": "2026-11-30T17:55:39Z",
       "image": null,
       "tags": [
-        "github",
         "arduino",
-        "c",
-        "cpp",
-        "display",
-        "e-ink-display",
-        "embedded-ui",
-        "esp32"
+        "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
+    },
+    {
+      "id": "arduino-forum:b88684300736",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Ventuno Q failed after 1 reboot - No Wi-Fi, No USB, No HDMI signal",
+      "url": "https://forum.arduino.cc/t/ventuno-q-failed-after-1-reboot-no-wi-fi-no-usb-no-hdmi-signal/1469765",
+      "summary": "",
+      "published_at": "2026-11-30T17:54:25Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:06Z"
     },
     {
       "id": "github:5eb1dfecd9f1",
@@ -467,7 +431,7 @@
       "title": "justcallmekoko/ESP32Marauder",
       "url": "https://github.com/justcallmekoko/ESP32Marauder",
       "summary": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
-      "published_at": "2026-11-29T13:20:56Z",
+      "published_at": "2026-11-30T17:53:11Z",
       "image": null,
       "tags": [
         "github",
@@ -480,43 +444,267 @@
         "dualband"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
+      "fetched_at": "2026-11-30T18:43:08Z"
     },
     {
-      "id": "arduino-forum:ef8eef148298",
+      "id": "arduino-forum:ef210cdb96ee",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Orion Robotics HV220 feedback servos (DaVinci / Orion Shield hexapods, 2013) – looking for original servo boards",
-      "url": "https://forum.arduino.cc/t/orion-robotics-hv220-feedback-servos-davinci-orion-shield-hexapods-2013-looking-for-original-servo-boards/1469612",
+      "title": "Electret Microphone Accuracy",
+      "url": "https://forum.arduino.cc/t/electret-microphone-accuracy/1469763",
       "summary": "",
-      "published_at": "2026-11-29T12:11:59Z",
+      "published_at": "2026-11-30T17:50:04Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
     },
     {
-      "id": "arduino-forum:33f16e9705a6",
+      "id": "github:96fb0ac21537",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "SpacehuhnTech/esp8266_deauther",
+      "url": "https://github.com/SpacehuhnTech/esp8266_deauther",
+      "summary": "Affordable WiFi hacking platform for testing and learning",
+      "published_at": "2026-11-30T17:10:45Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "attack",
+        "board",
+        "deauth",
+        "deauther",
+        "esp8266",
+        "hack"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:08Z"
+    },
+    {
+      "id": "github:e11d07998511",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "tinygo-org/tinygo",
+      "url": "https://github.com/tinygo-org/tinygo",
+      "summary": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
+      "published_at": "2026-11-30T16:48:37Z",
+      "image": null,
+      "tags": [
+        "github",
+        "adafruit",
+        "arduino",
+        "arm",
+        "avr",
+        "esp32",
+        "gpio",
+        "i2c"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:08Z"
+    },
+    {
+      "id": "github:66b15448c87b",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "makerspet/oomwoo",
+      "url": "https://github.com/makerspet/oomwoo",
+      "summary": "Open-source vacuum robot cleaner",
+      "published_at": "2026-11-30T16:39:49Z",
+      "image": null,
+      "tags": [
+        "github",
+        "3d-printing",
+        "arduino",
+        "diy-electronics",
+        "diy-project",
+        "esp32",
+        "esp32-arduino",
+        "home-assistant"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:08Z"
+    },
+    {
+      "id": "arduino-forum:aec3a57074bc",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Low tolerance for AI posts in the Reddit Arduino Forum",
-      "url": "https://forum.arduino.cc/t/low-tolerance-for-ai-posts-in-the-reddit-arduino-forum/1469609",
+      "title": "Uno Q wont use display",
+      "url": "https://forum.arduino.cc/t/uno-q-wont-use-display/1469748",
       "summary": "",
-      "published_at": "2026-11-29T11:28:09Z",
+      "published_at": "2026-11-30T15:33:13Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
+    },
+    {
+      "id": "github:694a788ea181",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "arendst/Tasmota",
+      "url": "https://github.com/arendst/Tasmota",
+      "summary": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at",
+      "published_at": "2026-11-30T15:33:10Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "automation",
+        "esp32",
+        "esp8266",
+        "firmware",
+        "iot",
+        "knx"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:08Z"
+    },
+    {
+      "id": "github:4afefab3e8c6",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "lvgl/lvgl",
+      "url": "https://github.com/lvgl/lvgl",
+      "summary": "LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.",
+      "published_at": "2026-11-30T15:08:53Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "c",
+        "cpp",
+        "display",
+        "e-ink-display",
+        "embedded-ui",
+        "esp32"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:08Z"
+    },
+    {
+      "id": "arduino-forum:c450657a5fc1",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Discourse not noting suspended account in ID card",
+      "url": "https://forum.arduino.cc/t/discourse-not-noting-suspended-account-in-id-card/1469743",
+      "summary": "",
+      "published_at": "2026-11-30T14:21:05Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:06Z"
+    },
+    {
+      "id": "github:88f8faa04665",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "platformio/platformio-core",
+      "url": "https://github.com/platformio/platformio-core",
+      "summary": "Your Gateway to Embedded Software Development Excellence :alien:",
+      "published_at": "2026-11-30T13:33:56Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "arm",
+        "avr",
+        "build-system",
+        "cmsis",
+        "debugging",
+        "embedded"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:08Z"
+    },
+    {
+      "id": "arduino-forum:e9139714368f",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Adafruit_GFX and ILI9486 drawBitmap and touchscreen issues",
+      "url": "https://forum.arduino.cc/t/adafruit-gfx-and-ili9486-drawbitmap-and-touchscreen-issues/1469652",
+      "summary": "",
+      "published_at": "2026-11-30T03:15:19Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:06Z"
+    },
+    {
+      "id": "github:e1062c116d4e",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "arduino/Arduino",
+      "url": "https://github.com/arduino/Arduino",
+      "summary": "Arduino IDE 1.x",
+      "published_at": "2026-11-30T01:28:13Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "ide",
+        "Java"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:08Z"
+    },
+    {
+      "id": "github:cfd3280c7b8c",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "gurugio/lowlevelprogramming-university",
+      "url": "https://github.com/gurugio/lowlevelprogramming-university",
+      "summary": "How to be low-level programmer",
+      "published_at": "2026-11-30T00:23:20Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "assembly",
+        "assembly-language-programming",
+        "c-programming",
+        "embedded-systems",
+        "firmware",
+        "hardware"
+      ],
+      "method": "api",
+      "fetched_at": "2026-11-30T18:43:08Z"
     },
     {
       "id": "arduino-forum:27471cc4c0e6",
@@ -534,75 +722,7 @@
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
-    },
-    {
-      "id": "github:cfd3280c7b8c",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "gurugio/lowlevelprogramming-university",
-      "url": "https://github.com/gurugio/lowlevelprogramming-university",
-      "summary": "How to be low-level programmer",
-      "published_at": "2026-11-29T10:17:22Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "assembly",
-        "assembly-language-programming",
-        "c-programming",
-        "embedded-systems",
-        "firmware",
-        "hardware"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
-    },
-    {
-      "id": "github:96fb0ac21537",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "SpacehuhnTech/esp8266_deauther",
-      "url": "https://github.com/SpacehuhnTech/esp8266_deauther",
-      "summary": "Affordable WiFi hacking platform for testing and learning",
-      "published_at": "2026-11-29T10:11:58Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "attack",
-        "board",
-        "deauth",
-        "deauther",
-        "esp8266",
-        "hack"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
-    },
-    {
-      "id": "github:e1062c116d4e",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "arduino/Arduino",
-      "url": "https://github.com/arduino/Arduino",
-      "summary": "Arduino IDE 1.x",
-      "published_at": "2026-11-29T09:07:42Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "ide",
-        "Java"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
     },
     {
       "id": "github:f6bc45260818",
@@ -626,7 +746,7 @@
         "dac"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
+      "fetched_at": "2026-11-30T18:43:08Z"
     },
     {
       "id": "arduino-forum:a3dfd366d318",
@@ -644,91 +764,7 @@
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
-    },
-    {
-      "id": "github:88f8faa04665",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "platformio/platformio-core",
-      "url": "https://github.com/platformio/platformio-core",
-      "summary": "Your Gateway to Embedded Software Development Excellence :alien:",
-      "published_at": "2026-11-28T21:17:21Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "arm",
-        "avr",
-        "build-system",
-        "cmsis",
-        "debugging",
-        "embedded"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
-    },
-    {
-      "id": "github:efd98bb82151",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "MarlinFirmware/Marlin",
-      "url": "https://github.com/MarlinFirmware/Marlin",
-      "summary": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all common platforms. Many commercial 3D printers come with Marlin installed. Check with your vendor if you need source code for your specific machine.",
-      "published_at": "2026-11-28T11:35:34Z",
-      "image": null,
-      "tags": [
-        "github",
-        "3d-printing",
-        "arduino",
-        "atmel",
-        "avr",
-        "esp32",
-        "firmware",
-        "hacktoberfest"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:52Z"
-    },
-    {
-      "id": "arduino-forum:d776eea5766a",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "@jim-p, a one time prolific poster here, is now just @anon",
-      "url": "https://forum.arduino.cc/t/jim-p-a-one-time-prolific-poster-here-is-now-just-anon-random-number/1469508",
-      "summary": "",
-      "published_at": "2026-11-28T10:20:21Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
-    },
-    {
-      "id": "arduino-forum:4755c9b4d284",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Burning bootloader using Arduino Uno R3",
-      "url": "https://forum.arduino.cc/t/burning-bootloader-using-arduino-uno-r3/1469500",
-      "summary": "",
-      "published_at": "2026-11-28T09:42:00Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
     },
     {
       "id": "arduino-forum:2db4a3df9fe1",
@@ -746,7 +782,7 @@
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
     },
     {
       "id": "arduino-forum:f1a8a3215cf2",
@@ -764,61 +800,43 @@
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
     },
     {
-      "id": "arduino-forum:4f8d945740d9",
+      "id": "arduino-forum:74bddaa2ce47",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Does only the DIYables 3.5 inch TFT screen shield work for the Arduino UNO R4 Wifi or is there any others?",
-      "url": "https://forum.arduino.cc/t/does-only-the-diyables-3-5-inch-tft-screen-shield-work-for-the-arduino-uno-r4-wifi-or-is-there-any-others/1469080",
+      "title": "ESP8266 + deep sleep + rtc memory",
+      "url": "https://forum.arduino.cc/t/esp8266-deep-sleep-rtc-memory/1469163",
       "summary": "",
-      "published_at": "2026-11-25T07:01:58Z",
+      "published_at": "2026-11-25T21:10:28Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
     },
     {
-      "id": "arduino-forum:17260712b959",
+      "id": "arduino-forum:c947ff538000",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Combined 2 sketches into 1 loop, only 1 sketch works",
-      "url": "https://forum.arduino.cc/t/combined-2-sketches-into-1-loop-only-1-sketch-works/1468660",
+      "title": "Arduino IDE broken (likely due to admin rights problem)",
+      "url": "https://forum.arduino.cc/t/arduino-ide-broken-likely-due-to-admin-rights-problem/1468549",
       "summary": "",
-      "published_at": "2026-11-21T15:00:36Z",
+      "published_at": "2026-11-20T20:57:07Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
-    },
-    {
-      "id": "arduino-forum:9485159c6f10",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Guide: Writing a single library for both Arduino and ESP-IDF frameworks (without duplicating code)",
-      "url": "https://forum.arduino.cc/t/guide-writing-a-single-library-for-both-arduino-and-esp-idf-frameworks-without-duplicating-code/1466972",
-      "summary": "",
-      "published_at": "2026-11-09T10:35:09Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
+      "fetched_at": "2026-11-30T18:43:06Z"
     },
     {
       "id": "makezine:68e22e1ddd9a",
@@ -1418,24 +1436,6 @@
       "method": "rss",
       "fetched_at": "2026-11-11T10:16:44Z",
       "stale": true
-    },
-    {
-      "id": "arduino-forum:e04a2a2d966d",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "[ITALIANO] Lo spamm bar (Part 3)",
-      "url": "https://forum.arduino.cc/t/italiano-lo-spamm-bar-part-3/1333957",
-      "summary": "",
-      "published_at": "2024-12-19T21:31:57Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-11-29T15:16:50Z"
     },
     {
       "id": "raspberrypi:aaea419589d5",
