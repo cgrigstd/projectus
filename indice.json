@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T18:47:20Z",
+  "generated_at": "2026-12-08T17:52:22Z",
   "user_agent": "ProjectusIndexer/1.0 (local discovery tool)",
   "sources": [
     {
@@ -54,7 +54,7 @@
       "http_status": null,
       "count": 10,
       "fetched_at": "2026-11-11T10:16:35Z",
-      "duration_ms": 136,
+      "duration_ms": 125,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://makezine.com/feed/"
@@ -96,7 +96,7 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:38Z",
-      "duration_ms": 440,
+      "duration_ms": 146,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://learn.adafruit.com/feed"
@@ -152,7 +152,7 @@
       "http_status": 403,
       "count": 0,
       "fetched_at": null,
-      "duration_ms": 206,
+      "duration_ms": 120,
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "stale": false,
       "url": "https://electrogeek.com/feed/"
@@ -180,7 +180,7 @@
       "http_status": null,
       "count": 9,
       "fetched_at": "2026-11-11T10:16:44Z",
-      "duration_ms": 1333,
+      "duration_ms": 985,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.inventable.eu/feed/"
@@ -235,8 +235,8 @@
       "status": "ok",
       "http_status": 200,
       "count": 12,
-      "fetched_at": "2026-12-07T18:47:08Z",
-      "duration_ms": 596,
+      "fetched_at": "2026-12-08T17:52:12Z",
+      "duration_ms": 378,
       "error": null,
       "stale": false,
       "url": "https://forum.arduino.cc/latest.json"
@@ -249,8 +249,8 @@
       "status": "ok",
       "http_status": 200,
       "count": 12,
-      "fetched_at": "2026-12-07T18:47:11Z",
-      "duration_ms": 1024,
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "duration_ms": 718,
       "error": null,
       "stale": false,
       "url": "https://api.github.com/search/repositories?q=topic%3Aarduino&sort=stars&order=desc&per_page=12"
@@ -320,7 +320,7 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:53Z",
-      "duration_ms": 1086,
+      "duration_ms": 838,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.raspberrypi.com/tutorials/feed/"
@@ -334,37 +334,13 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:58Z",
-      "duration_ms": 1788,
+      "duration_ms": 986,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.hispasonic.com/rss"
     }
   ],
   "items": [
-    {
-      "id": "github:66b15448c87b",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "makerspet/oomwoo",
-      "url": "https://github.com/makerspet/oomwoo",
-      "summary": "Open-source vacuum robot cleaner",
-      "published_at": "2026-12-07T17:14:34Z",
-      "image": null,
-      "tags": [
-        "github",
-        "3d-printing",
-        "arduino",
-        "diy-electronics",
-        "diy-project",
-        "esp32",
-        "esp32-arduino",
-        "home-assistant"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
     {
       "id": "github:c910da55360c",
       "source_id": "github",
@@ -374,7 +350,7 @@
       "title": "espressif/arduino-esp32",
       "url": "https://github.com/espressif/arduino-esp32",
       "summary": "Arduino core for the ESP32 family of SoCs",
-      "published_at": "2026-12-07T16:21:41Z",
+      "published_at": "2026-12-08T17:37:01Z",
       "image": null,
       "tags": [
         "github",
@@ -384,69 +360,7 @@
         "C++"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "github:5eb1dfecd9f1",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "justcallmekoko/ESP32Marauder",
-      "url": "https://github.com/justcallmekoko/ESP32Marauder",
-      "summary": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
-      "published_at": "2026-12-07T16:17:26Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "beacon",
-        "bluetooth",
-        "command-line",
-        "deauthentication",
-        "defensive",
-        "dualband"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "arduino-forum:929bf064fad9",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "MG996R Servo Motor with power supply",
-      "url": "https://forum.arduino.cc/t/mg996r-servo-motor-with-power-supply/1470641",
-      "summary": "",
-      "published_at": "2026-12-07T15:57:00Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
-    },
-    {
-      "id": "github:e1062c116d4e",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "arduino/Arduino",
-      "url": "https://github.com/arduino/Arduino",
-      "summary": "Arduino IDE 1.x",
-      "published_at": "2026-12-07T15:29:23Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "ide",
-        "Java"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
+      "fetched_at": "2026-12-08T17:52:14Z"
     },
     {
       "id": "github:88f8faa04665",
@@ -457,7 +371,7 @@
       "title": "platformio/platformio-core",
       "url": "https://github.com/platformio/platformio-core",
       "summary": "Your Gateway to Embedded Software Development Excellence :alien:",
-      "published_at": "2026-12-07T15:21:12Z",
+      "published_at": "2026-12-08T17:34:14Z",
       "image": null,
       "tags": [
         "github",
@@ -470,25 +384,315 @@
         "embedded"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
+      "fetched_at": "2026-12-08T17:52:14Z"
     },
     {
-      "id": "arduino-forum:00013f986b16",
+      "id": "github:5eb1dfecd9f1",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "justcallmekoko/ESP32Marauder",
+      "url": "https://github.com/justcallmekoko/ESP32Marauder",
+      "summary": "A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32",
+      "published_at": "2026-12-08T16:36:27Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "beacon",
+        "bluetooth",
+        "command-line",
+        "deauthentication",
+        "defensive",
+        "dualband"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "github:694a788ea181",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "arendst/Tasmota",
+      "url": "https://github.com/arendst/Tasmota",
+      "summary": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at",
+      "published_at": "2026-12-08T16:35:01Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "automation",
+        "esp32",
+        "esp8266",
+        "firmware",
+        "iot",
+        "knx"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "github:efd98bb82151",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "MarlinFirmware/Marlin",
+      "url": "https://github.com/MarlinFirmware/Marlin",
+      "summary": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all common platforms. Many commercial 3D printers come with Marlin installed. Check with your vendor if you need source code for your specific machine.",
+      "published_at": "2026-12-08T16:33:11Z",
+      "image": null,
+      "tags": [
+        "github",
+        "3d-printing",
+        "arduino",
+        "atmel",
+        "avr",
+        "esp32",
+        "firmware",
+        "hacktoberfest"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "github:cfd3280c7b8c",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "gurugio/lowlevelprogramming-university",
+      "url": "https://github.com/gurugio/lowlevelprogramming-university",
+      "summary": "How to be low-level programmer",
+      "published_at": "2026-12-08T16:16:24Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "assembly",
+        "assembly-language-programming",
+        "c-programming",
+        "embedded-systems",
+        "firmware",
+        "hardware"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "github:e11d07998511",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "tinygo-org/tinygo",
+      "url": "https://github.com/tinygo-org/tinygo",
+      "summary": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
+      "published_at": "2026-12-08T15:36:30Z",
+      "image": null,
+      "tags": [
+        "github",
+        "adafruit",
+        "arduino",
+        "arm",
+        "avr",
+        "esp32",
+        "gpio",
+        "i2c"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "github:66b15448c87b",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "makerspet/oomwoo",
+      "url": "https://github.com/makerspet/oomwoo",
+      "summary": "Open-source vacuum robot cleaner",
+      "published_at": "2026-12-08T14:50:41Z",
+      "image": null,
+      "tags": [
+        "github",
+        "3d-printing",
+        "arduino",
+        "diy-electronics",
+        "diy-project",
+        "esp32",
+        "esp32-arduino",
+        "home-assistant"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "arduino-forum:8a0be5783ebb",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Arduino UNO Clone (ATmega328PB) – Upload Failed: Programmer Is Not Responding (COM4)",
-      "url": "https://forum.arduino.cc/t/arduino-uno-clone-atmega328pb-upload-failed-programmer-is-not-responding-com4/1470623",
+      "title": "DIY phone that can send and receive and send calls",
+      "url": "https://forum.arduino.cc/t/diy-phone-that-can-send-and-receive-and-send-calls/1470812",
       "summary": "",
-      "published_at": "2026-12-07T14:34:29Z",
+      "published_at": "2026-12-08T13:45:47Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
+      "fetched_at": "2026-12-08T17:52:12Z"
+    },
+    {
+      "id": "arduino-forum:2e5476b5a393",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "ESP32-C3 Water Leak Monitor – Backup Wi-Fi Failover Not Working Consistently",
+      "url": "https://forum.arduino.cc/t/esp32-c3-water-leak-monitor-backup-wi-fi-failover-not-working-consistently/1470808",
+      "summary": "",
+      "published_at": "2026-12-08T13:38:11Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:12Z"
+    },
+    {
+      "id": "github:f6bc45260818",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "rwaldron/johnny-five",
+      "url": "https://github.com/rwaldron/johnny-five",
+      "summary": "JavaScript Robotics and IoT programming framework, developed at Bocoup.",
+      "published_at": "2026-12-08T11:11:03Z",
+      "image": null,
+      "tags": [
+        "github",
+        "1-wire",
+        "adc",
+        "arduino",
+        "beaglebone-black",
+        "bluetooth",
+        "chip",
+        "dac"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "github:a2e871241d1d",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "hybridgroup/gobot",
+      "url": "https://github.com/hybridgroup/gobot",
+      "summary": "Golang framework for robotics, drones, and the Internet of Things (IoT)",
+      "published_at": "2026-12-08T03:27:45Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "beaglebone",
+        "beaglebone-black",
+        "bluetooth",
+        "bluetooth-le",
+        "drone",
+        "go"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "github:e1062c116d4e",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "arduino/Arduino",
+      "url": "https://github.com/arduino/Arduino",
+      "summary": "Arduino IDE 1.x",
+      "published_at": "2026-12-08T00:48:33Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "ide",
+        "Java"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
+    },
+    {
+      "id": "arduino-forum:10c49ecb72c4",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Car progression and growth opinions",
+      "url": "https://forum.arduino.cc/t/car-progression-and-growth-opinions/1470666",
+      "summary": "",
+      "published_at": "2026-12-08T00:04:43Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:12Z"
+    },
+    {
+      "id": "arduino-forum:c9afff22ca2a",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Introducing Visuino AI Beta — Visual Arduino programming just got AI assistance",
+      "url": "https://forum.arduino.cc/t/introducing-visuino-ai-beta-visual-arduino-programming-just-got-ai-assistance/1470657",
+      "summary": "",
+      "published_at": "2026-12-07T21:47:21Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:12Z"
+    },
+    {
+      "id": "github:96fb0ac21537",
+      "source_id": "github",
+      "source_name": "GitHub",
+      "category": "hardware",
+      "language": "multi",
+      "title": "SpacehuhnTech/esp8266_deauther",
+      "url": "https://github.com/SpacehuhnTech/esp8266_deauther",
+      "summary": "Affordable WiFi hacking platform for testing and learning",
+      "published_at": "2026-12-07T20:51:35Z",
+      "image": null,
+      "tags": [
+        "github",
+        "arduino",
+        "attack",
+        "board",
+        "deauth",
+        "deauther",
+        "esp8266",
+        "hack"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:14Z"
     },
     {
       "id": "arduino-forum:52ba9c0b83e3",
@@ -506,205 +710,7 @@
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
-    },
-    {
-      "id": "github:a2e871241d1d",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "hybridgroup/gobot",
-      "url": "https://github.com/hybridgroup/gobot",
-      "summary": "Golang framework for robotics, drones, and the Internet of Things (IoT)",
-      "published_at": "2026-12-07T13:13:41Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "beaglebone",
-        "beaglebone-black",
-        "bluetooth",
-        "bluetooth-le",
-        "drone",
-        "go"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "github:cfd3280c7b8c",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "gurugio/lowlevelprogramming-university",
-      "url": "https://github.com/gurugio/lowlevelprogramming-university",
-      "summary": "How to be low-level programmer",
-      "published_at": "2026-12-07T13:13:27Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "assembly",
-        "assembly-language-programming",
-        "c-programming",
-        "embedded-systems",
-        "firmware",
-        "hardware"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "github:e11d07998511",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "tinygo-org/tinygo",
-      "url": "https://github.com/tinygo-org/tinygo",
-      "summary": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
-      "published_at": "2026-12-07T13:11:47Z",
-      "image": null,
-      "tags": [
-        "github",
-        "adafruit",
-        "arduino",
-        "arm",
-        "avr",
-        "esp32",
-        "gpio",
-        "i2c"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "github:efd98bb82151",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "MarlinFirmware/Marlin",
-      "url": "https://github.com/MarlinFirmware/Marlin",
-      "summary": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. Marlin supports all common platforms. Many commercial 3D printers come with Marlin installed. Check with your vendor if you need source code for your specific machine.",
-      "published_at": "2026-12-07T09:40:19Z",
-      "image": null,
-      "tags": [
-        "github",
-        "3d-printing",
-        "arduino",
-        "atmel",
-        "avr",
-        "esp32",
-        "firmware",
-        "hacktoberfest"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "arduino-forum:8047ca0eacda",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "How Can a Mobile App Communicate with an Arduino-Based IoT Device?",
-      "url": "https://forum.arduino.cc/t/how-can-a-mobile-app-communicate-with-an-arduino-based-iot-device/1470555",
-      "summary": "",
-      "published_at": "2026-12-07T08:01:54Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
-    },
-    {
-      "id": "github:694a788ea181",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "arendst/Tasmota",
-      "url": "https://github.com/arendst/Tasmota",
-      "summary": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at",
-      "published_at": "2026-12-07T06:29:08Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "automation",
-        "esp32",
-        "esp8266",
-        "firmware",
-        "iot",
-        "knx"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "github:96fb0ac21537",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "SpacehuhnTech/esp8266_deauther",
-      "url": "https://github.com/SpacehuhnTech/esp8266_deauther",
-      "summary": "Affordable WiFi hacking platform for testing and learning",
-      "published_at": "2026-12-07T06:01:49Z",
-      "image": null,
-      "tags": [
-        "github",
-        "arduino",
-        "attack",
-        "board",
-        "deauth",
-        "deauther",
-        "esp8266",
-        "hack"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "arduino-forum:3ea62f63669f",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "~6ms hitches on M4 core of Giga R1",
-      "url": "https://forum.arduino.cc/t/6ms-hitches-on-m4-core-of-giga-r1/1470522",
-      "summary": "",
-      "published_at": "2026-12-07T02:30:13Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
-    },
-    {
-      "id": "arduino-forum:8388fc838df5",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Project: Bridge Crane",
-      "url": "https://forum.arduino.cc/t/project-bridge-crane/1470519",
-      "summary": "",
-      "published_at": "2026-12-07T00:02:08Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
+      "fetched_at": "2026-12-08T17:52:12Z"
     },
     {
       "id": "arduino-forum:1fe170942f56",
@@ -722,85 +728,61 @@
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
+      "fetched_at": "2026-12-08T17:52:12Z"
     },
     {
-      "id": "arduino-forum:9e3aa0c1c216",
+      "id": "arduino-forum:c784fd257e1a",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Manual mower upgrade vs full autonomous build - seeking input",
-      "url": "https://forum.arduino.cc/t/manual-mower-upgrade-vs-full-autonomous-build-seeking-input/1470510",
+      "title": "Using pre-made Buck boost modules",
+      "url": "https://forum.arduino.cc/t/using-pre-made-buck-boost-modules/1470220",
       "summary": "",
-      "published_at": "2026-12-06T21:44:53Z",
+      "published_at": "2026-12-04T08:38:32Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
+      "fetched_at": "2026-12-08T17:52:12Z"
     },
     {
-      "id": "github:f6bc45260818",
-      "source_id": "github",
-      "source_name": "GitHub",
-      "category": "hardware",
-      "language": "multi",
-      "title": "rwaldron/johnny-five",
-      "url": "https://github.com/rwaldron/johnny-five",
-      "summary": "JavaScript Robotics and IoT programming framework, developed at Bocoup.",
-      "published_at": "2026-12-06T14:06:41Z",
-      "image": null,
-      "tags": [
-        "github",
-        "1-wire",
-        "adc",
-        "arduino",
-        "beaglebone-black",
-        "bluetooth",
-        "chip",
-        "dac"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:11Z"
-    },
-    {
-      "id": "arduino-forum:0100b923a61c",
+      "id": "arduino-forum:c5688c7b46fc",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "My continuing battle with passing arrays",
-      "url": "https://forum.arduino.cc/t/my-continuing-battle-with-passing-arrays/1470332",
+      "title": "Wired, but not Ethernet, communications between MCU and PC",
+      "url": "https://forum.arduino.cc/t/wired-but-not-ethernet-communications-between-mcu-and-pc/1470211",
       "summary": "",
-      "published_at": "2026-12-04T20:51:27Z",
+      "published_at": "2026-12-03T21:31:10Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
+      "fetched_at": "2026-12-08T17:52:12Z"
     },
     {
-      "id": "arduino-forum:99e29c9386b2",
+      "id": "arduino-forum:a4d80ef3ece4",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Benchmarking the Portenta X8 - Transfers between the A53 and M7 Cores",
-      "url": "https://forum.arduino.cc/t/benchmarking-the-portenta-x8-transfers-between-the-a53-and-m7-cores/1469940",
+      "title": "NEMA 17 jittering when being controlled by an A4988 and ESP32-S3",
+      "url": "https://forum.arduino.cc/t/nema-17-jittering-when-being-controlled-by-an-a4988-and-esp32-s3/1469942",
       "summary": "",
-      "published_at": "2026-12-01T19:49:31Z",
+      "published_at": "2026-12-01T20:53:50Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
+      "fetched_at": "2026-12-08T17:52:12Z"
     },
     {
       "id": "makezine:68e22e1ddd9a",
@@ -1087,6 +1069,42 @@
       "stale": true
     },
     {
+      "id": "arduino-forum:da8d9dfc7a9a",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Looking for Arduino and ESP32 Volunteers to Help Street Cats in the UAE",
+      "url": "https://forum.arduino.cc/t/looking-for-arduino-and-esp32-volunteers-to-help-street-cats-in-the-uae/1465257",
+      "summary": "",
+      "published_at": "2026-10-26T10:42:45Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:12Z"
+    },
+    {
+      "id": "arduino-forum:6c3745c9e9b6",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Upload to ESP32D board fails: \"Wrong boot mode detected (0x13)\"",
+      "url": "https://forum.arduino.cc/t/upload-to-esp32d-board-fails-wrong-boot-mode-detected-0x13/1464953",
+      "summary": "",
+      "published_at": "2026-10-23T20:42:45Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-08T17:52:12Z"
+    },
+    {
       "id": "adafruit:5ddddfd13b1f",
       "source_id": "adafruit",
       "source_name": "Adafruit Learning System",
@@ -1197,24 +1215,6 @@
       "method": "rss",
       "fetched_at": "2026-11-11T10:16:38Z",
       "stale": true
-    },
-    {
-      "id": "arduino-forum:ae8c5afe9369",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Issues with Ventuno Q (m.2, tmp, App Lab)",
-      "url": "https://forum.arduino.cc/t/issues-with-ventuno-q-m-2-tmp-app-lab/1460599",
-      "summary": "",
-      "published_at": "2026-09-23T05:23:18Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
     },
     {
       "id": "inventable:b86252277a3a",
@@ -1435,7 +1435,7 @@
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-07T18:47:08Z"
+      "fetched_at": "2026-12-08T17:52:12Z"
     },
     {
       "id": "raspberrypi:aaea419589d5",
