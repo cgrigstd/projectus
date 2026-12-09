@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T17:52:22Z",
+  "generated_at": "2026-12-09T20:14:22Z",
   "user_agent": "ProjectusIndexer/1.0 (local discovery tool)",
   "sources": [
     {
@@ -54,7 +54,7 @@
       "http_status": null,
       "count": 10,
       "fetched_at": "2026-11-11T10:16:35Z",
-      "duration_ms": 125,
+      "duration_ms": 60,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://makezine.com/feed/"
@@ -96,7 +96,7 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:38Z",
-      "duration_ms": 146,
+      "duration_ms": 162,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://learn.adafruit.com/feed"
@@ -152,7 +152,7 @@
       "http_status": 403,
       "count": 0,
       "fetched_at": null,
-      "duration_ms": 120,
+      "duration_ms": 149,
       "error": "HTTPError: HTTP Error 403: Forbidden",
       "stale": false,
       "url": "https://electrogeek.com/feed/"
@@ -180,7 +180,7 @@
       "http_status": null,
       "count": 9,
       "fetched_at": "2026-11-11T10:16:44Z",
-      "duration_ms": 985,
+      "duration_ms": 1323,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.inventable.eu/feed/"
@@ -235,8 +235,8 @@
       "status": "ok",
       "http_status": 200,
       "count": 12,
-      "fetched_at": "2026-12-08T17:52:12Z",
-      "duration_ms": 378,
+      "fetched_at": "2026-12-09T20:14:12Z",
+      "duration_ms": 514,
       "error": null,
       "stale": false,
       "url": "https://forum.arduino.cc/latest.json"
@@ -246,13 +246,13 @@
       "name": "GitHub",
       "method": "api",
       "type": "github_search",
-      "status": "ok",
-      "http_status": 200,
+      "status": "error",
+      "http_status": 403,
       "count": 12,
       "fetched_at": "2026-12-08T17:52:14Z",
-      "duration_ms": 718,
-      "error": null,
-      "stale": false,
+      "duration_ms": 14,
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
+      "stale": true,
       "url": "https://api.github.com/search/repositories?q=topic%3Aarduino&sort=stars&order=desc&per_page=12"
     },
     {
@@ -320,7 +320,7 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:53Z",
-      "duration_ms": 838,
+      "duration_ms": 709,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.raspberrypi.com/tutorials/feed/"
@@ -334,13 +334,139 @@
       "http_status": null,
       "count": 12,
       "fetched_at": "2026-11-11T10:16:58Z",
-      "duration_ms": 986,
+      "duration_ms": 819,
       "error": "TypeError: 'resolve_entities' is an invalid keyword argument for XMLParser()",
       "stale": true,
       "url": "https://www.hispasonic.com/rss"
     }
   ],
   "items": [
+    {
+      "id": "arduino-forum:338081f155ab",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "What type of cable should I use for serial communication with Arduino UNO?",
+      "url": "https://forum.arduino.cc/t/what-type-of-cable-should-i-use-for-serial-communication-with-arduino-uno/1470989",
+      "summary": "",
+      "published_at": "2026-12-09T18:29:40Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-09T20:14:12Z"
+    },
+    {
+      "id": "arduino-forum:0f5704597506",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "UNO Q stays in USB device mode with official 8-in-1 hub (kernel 7.0): ANX7625 never reports host role",
+      "url": "https://forum.arduino.cc/t/uno-q-stays-in-usb-device-mode-with-official-8-in-1-hub-kernel-7-0-anx7625-never-reports-host-role/1470978",
+      "summary": "",
+      "published_at": "2026-12-09T16:17:33Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-09T20:14:12Z"
+    },
+    {
+      "id": "arduino-forum:fadca37ce59d",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Grayscale from RPi Camera V2 after flashing latest OS image",
+      "url": "https://forum.arduino.cc/t/grayscale-from-rpi-camera-v2-after-flashing-latest-os-image/1471000",
+      "summary": "",
+      "published_at": "2026-12-09T15:10:36Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-09T20:14:12Z"
+    },
+    {
+      "id": "arduino-forum:747dd0dc9dc6",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Project: automatic white board eraser",
+      "url": "https://forum.arduino.cc/t/project-automatic-white-board-eraser/1470962",
+      "summary": "",
+      "published_at": "2026-12-09T14:48:57Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-09T20:14:12Z"
+    },
+    {
+      "id": "arduino-forum:5137d1398f10",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "How do i make my arduino uno q into a cyberdeck?",
+      "url": "https://forum.arduino.cc/t/how-do-i-make-my-arduino-uno-q-into-a-cyberdeck/1470958",
+      "summary": "",
+      "published_at": "2026-12-09T14:06:15Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-09T20:14:12Z"
+    },
+    {
+      "id": "arduino-forum:f1058245bc0c",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Coil on plug on carburetor engine",
+      "url": "https://forum.arduino.cc/t/coil-on-plug-on-carburetor-engine/1470950",
+      "summary": "",
+      "published_at": "2026-12-09T12:33:26Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-09T20:14:12Z"
+    },
+    {
+      "id": "arduino-forum:b43f7fad6d08",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Serial monitor outputting gibberish",
+      "url": "https://forum.arduino.cc/t/serial-monitor-outputting-gibberish/1470848",
+      "summary": "",
+      "published_at": "2026-12-09T02:06:16Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-09T20:14:12Z"
+    },
     {
       "id": "github:c910da55360c",
       "source_id": "github",
@@ -360,7 +486,8 @@
         "C++"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:88f8faa04665",
@@ -384,7 +511,8 @@
         "embedded"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:5eb1dfecd9f1",
@@ -408,7 +536,8 @@
         "dualband"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:694a788ea181",
@@ -432,7 +561,8 @@
         "knx"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:efd98bb82151",
@@ -456,7 +586,8 @@
         "hacktoberfest"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:cfd3280c7b8c",
@@ -480,7 +611,8 @@
         "hardware"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:e11d07998511",
@@ -504,7 +636,8 @@
         "i2c"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:66b15448c87b",
@@ -528,7 +661,8 @@
         "home-assistant"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "arduino-forum:8a0be5783ebb",
@@ -546,25 +680,7 @@
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
-    },
-    {
-      "id": "arduino-forum:2e5476b5a393",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "ESP32-C3 Water Leak Monitor – Backup Wi-Fi Failover Not Working Consistently",
-      "url": "https://forum.arduino.cc/t/esp32-c3-water-leak-monitor-backup-wi-fi-failover-not-working-consistently/1470808",
-      "summary": "",
-      "published_at": "2026-12-08T13:38:11Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
+      "fetched_at": "2026-12-09T20:14:12Z"
     },
     {
       "id": "github:f6bc45260818",
@@ -588,7 +704,8 @@
         "dac"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:a2e871241d1d",
@@ -612,7 +729,8 @@
         "go"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:e1062c116d4e",
@@ -632,43 +750,8 @@
         "Java"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
-    },
-    {
-      "id": "arduino-forum:10c49ecb72c4",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Car progression and growth opinions",
-      "url": "https://forum.arduino.cc/t/car-progression-and-growth-opinions/1470666",
-      "summary": "",
-      "published_at": "2026-12-08T00:04:43Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
-    },
-    {
-      "id": "arduino-forum:c9afff22ca2a",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Introducing Visuino AI Beta — Visual Arduino programming just got AI assistance",
-      "url": "https://forum.arduino.cc/t/introducing-visuino-ai-beta-visual-arduino-programming-just-got-ai-assistance/1470657",
-      "summary": "",
-      "published_at": "2026-12-07T21:47:21Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
       "id": "github:96fb0ac21537",
@@ -692,97 +775,62 @@
         "hack"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:14Z"
+      "fetched_at": "2026-12-08T17:52:14Z",
+      "stale": true
     },
     {
-      "id": "arduino-forum:52ba9c0b83e3",
+      "id": "arduino-forum:8388fc838df5",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Bird counter counts twice",
-      "url": "https://forum.arduino.cc/t/bird-counter-counts-twice/1470619",
+      "title": "Project: Bridge Crane",
+      "url": "https://forum.arduino.cc/t/project-bridge-crane/1470519",
       "summary": "",
-      "published_at": "2026-12-07T13:49:57Z",
+      "published_at": "2026-12-07T00:02:08Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
+      "fetched_at": "2026-12-09T20:14:12Z"
     },
     {
-      "id": "arduino-forum:1fe170942f56",
+      "id": "arduino-forum:22833505951f",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Arduino mega 2560, servo motor tutorial",
-      "url": "https://forum.arduino.cc/t/arduino-mega-2560-servo-motor-tutorial/1470514",
+      "title": "UNO Q not found by App Lab in network mode on Windows 11 (ping, SSH and .local all work)",
+      "url": "https://forum.arduino.cc/t/uno-q-not-found-by-app-lab-in-network-mode-on-windows-11-ping-ssh-and-local-all-work/1470460",
       "summary": "",
-      "published_at": "2026-12-06T22:10:25Z",
+      "published_at": "2026-12-06T05:25:33Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
+      "fetched_at": "2026-12-09T20:14:12Z"
     },
     {
-      "id": "arduino-forum:c784fd257e1a",
+      "id": "arduino-forum:bf1b20664bc8",
       "source_id": "arduino-forum",
       "source_name": "Arduino Forum",
       "category": "electronica",
       "language": "multi",
-      "title": "Using pre-made Buck boost modules",
-      "url": "https://forum.arduino.cc/t/using-pre-made-buck-boost-modules/1470220",
+      "title": "Newest flash to UNO Q failed",
+      "url": "https://forum.arduino.cc/t/newest-flash-to-uno-q-failed/1468546",
       "summary": "",
-      "published_at": "2026-12-04T08:38:32Z",
+      "published_at": "2026-11-20T20:22:30Z",
       "image": null,
       "tags": [
         "arduino",
         "foro"
       ],
       "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
-    },
-    {
-      "id": "arduino-forum:c5688c7b46fc",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Wired, but not Ethernet, communications between MCU and PC",
-      "url": "https://forum.arduino.cc/t/wired-but-not-ethernet-communications-between-mcu-and-pc/1470211",
-      "summary": "",
-      "published_at": "2026-12-03T21:31:10Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
-    },
-    {
-      "id": "arduino-forum:a4d80ef3ece4",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "NEMA 17 jittering when being controlled by an A4988 and ESP32-S3",
-      "url": "https://forum.arduino.cc/t/nema-17-jittering-when-being-controlled-by-an-a4988-and-esp32-s3/1469942",
-      "summary": "",
-      "published_at": "2026-12-01T20:53:50Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
+      "fetched_at": "2026-12-09T20:14:12Z"
     },
     {
       "id": "makezine:68e22e1ddd9a",
@@ -1069,42 +1117,6 @@
       "stale": true
     },
     {
-      "id": "arduino-forum:da8d9dfc7a9a",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Looking for Arduino and ESP32 Volunteers to Help Street Cats in the UAE",
-      "url": "https://forum.arduino.cc/t/looking-for-arduino-and-esp32-volunteers-to-help-street-cats-in-the-uae/1465257",
-      "summary": "",
-      "published_at": "2026-10-26T10:42:45Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
-    },
-    {
-      "id": "arduino-forum:6c3745c9e9b6",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "Upload to ESP32D board fails: \"Wrong boot mode detected (0x13)\"",
-      "url": "https://forum.arduino.cc/t/upload-to-esp32d-board-fails-wrong-boot-mode-detected-0x13/1464953",
-      "summary": "",
-      "published_at": "2026-10-23T20:42:45Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
-    },
-    {
       "id": "adafruit:5ddddfd13b1f",
       "source_id": "adafruit",
       "source_name": "Adafruit Learning System",
@@ -1312,6 +1324,24 @@
       "stale": true
     },
     {
+      "id": "arduino-forum:ca749fe224b2",
+      "source_id": "arduino-forum",
+      "source_name": "Arduino Forum",
+      "category": "electronica",
+      "language": "multi",
+      "title": "Nextion editor on Linux Mint",
+      "url": "https://forum.arduino.cc/t/nextion-editor-on-linux-mint/1448452",
+      "summary": "",
+      "published_at": "2026-06-15T05:02:25Z",
+      "image": null,
+      "tags": [
+        "arduino",
+        "foro"
+      ],
+      "method": "api",
+      "fetched_at": "2026-12-09T20:14:12Z"
+    },
+    {
       "id": "inventable:fa5eb1622ef1",
       "source_id": "inventable",
       "source_name": "Inventable",
@@ -1418,24 +1448,6 @@
       "method": "rss",
       "fetched_at": "2026-11-11T10:16:44Z",
       "stale": true
-    },
-    {
-      "id": "arduino-forum:e04a2a2d966d",
-      "source_id": "arduino-forum",
-      "source_name": "Arduino Forum",
-      "category": "electronica",
-      "language": "multi",
-      "title": "[ITALIANO] Lo spamm bar (Part 3)",
-      "url": "https://forum.arduino.cc/t/italiano-lo-spamm-bar-part-3/1333957",
-      "summary": "",
-      "published_at": "2024-12-19T21:31:57Z",
-      "image": null,
-      "tags": [
-        "arduino",
-        "foro"
-      ],
-      "method": "api",
-      "fetched_at": "2026-12-08T17:52:12Z"
     },
     {
       "id": "raspberrypi:aaea419589d5",
